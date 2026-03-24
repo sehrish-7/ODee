@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ODee | HOD Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="justify-content: flex-start; padding-top: 50px;">
+    <h1 class="brand-title" style="font-size: 2.5rem; margin-bottom: 10px;">ODee | HOD</h1>
+    
+    <div class="dashboard-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:30px;">
+            <h2 style="color:var(--deep-purple)">Pending Approvals</h2>
+            <a href="/" style="color:var(--deep-purple); font-weight:600; text-decoration:none;">Logout</a>
+        </div>
+
+        <table style="width:100%; border-collapse:collapse;">
+            <thead>
+                <tr style="text-align:left; color:#888; font-size:0.85rem; border-bottom:2px solid var(--pastel-purple);">
+                    <th style="padding:15px">Student</th>
+                    <th style="padding:15px">Date</th>
+                    <th style="padding:15px">Reason</th>
+                    <th style="padding:15px">Duration</th>
+                    <th style="padding:15px">Action</th>
+                </tr>
+            </thead>
+            <tbody id="odTableBody">
+                </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

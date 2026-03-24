@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODee | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="brand-title">ODee</h1>
+
+    <div class="login-box-tall">
+        <h2>Student OD Tracker</h2>
+        <p>Login to manage your On-Duty requests</p>
+        
+        <form id="loginForm">
+            <div class="input-group">
+                <label>I am a:</label>
+                <select id="userRole" required>
+                    <option value="student">Student</option>
+                    <option value="hod">HOD</option>
+                    <option value="faculty">Faculty Coordinator</option>
+                    <option value="staff">Staff</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>User ID</label>
+                <input type="text" id="username" placeholder="e.g. STU101" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+
+            <button type="submit" id="loginBtn" class="login-btn-creative">LOGIN</button>
+            <a href="#" class="forgot-password">Forgot Password? Contact Admin</a>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

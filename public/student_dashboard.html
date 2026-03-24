@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ODee | Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="justify-content: flex-start; padding-top: 40px;">
+    <h1 class="brand-title" style="font-size: 2.5rem; margin-bottom: 10px;">ODee</h1>
+
+    <div class="dashboard-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:30px;">
+            <h2>Your OD Requests</h2>
+            <div style="display:flex; gap:15px; align-items:center;">
+                <button onclick="document.getElementById('odModal').style.display='flex'" class="login-btn-creative" style="width:auto; padding:10px 20px;">+ New Request</button>
+                <a href="/" style="color:var(--deep-purple); text-decoration:none; font-weight:600;">Logout</a>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Student</th>
+                    <th>Date</th>
+                    <th>Reason</th>
+                    <th>Duration</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="odTableBody"></tbody>
+        </table>
+    </div>
+
+    <div id="odModal" class="modal" style="display: none;">
+        <div class="modal-content login-box-tall">
+            <span class="close-btn" onclick="document.getElementById('odModal').style.display='none'">&times;</span>
+            <h2>New OD Request</h2>
+            <p>Fill in details for approval</p>
+            <form id="odForm">
+                <div class="input-group">
+                    <label>Event Date</label>
+                    <input type="date" id="eventDate" required>
+                </div>
+                <div class="input-group">
+                    <label>Reason</label>
+                    <input type="text" id="reason" placeholder="e.g. Workshop" required>
+                </div>
+                <div class="input-group">
+                    <label>Duration (Days)</label>
+                    <input type="number" id="duration" min="1" max="5" value="1" required>
+                </div>
+                <button type="submit" class="login-btn-creative">SUBMIT</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
